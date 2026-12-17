@@ -1,0 +1,3 @@
+tests/err/typemismatch.pcd:3:17: error: type mismatch: expected Integer, got String
+    3 |   A: Integer := 'str';
+      |                 ^^^^^

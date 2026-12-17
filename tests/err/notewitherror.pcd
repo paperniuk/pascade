@@ -1,0 +1,10 @@
+program NoteWithError;
+
+type
+  Point = record
+    X: Integer;
+  end;
+
+begin
+  print Missing;
+end.

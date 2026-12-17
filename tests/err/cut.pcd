@@ -1,0 +1,3 @@
+program T;
+var
+  X := 1 +

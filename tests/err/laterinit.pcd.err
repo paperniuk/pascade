@@ -1,0 +1,4 @@
+tests/err/laterinit.pcd:3:8: error: cannot use 'B' in an initial value: it is declared later
+    3 |   A := B + 1;
+      |        ^
+hint: initial values may only use data declared above

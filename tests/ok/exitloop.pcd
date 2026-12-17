@@ -1,0 +1,20 @@
+program ExitLoop;
+
+begin
+  for I := 1 to 10 do
+  begin
+    if I = 3 then
+      Continue;
+    if I = 6 then
+      Break;
+    print I;
+  end;
+  var N := 0;
+  while True do
+  begin
+    N := N + 1;
+    if N >= 4 then
+      Exit;
+  end;
+  print 'never printed';
+end.

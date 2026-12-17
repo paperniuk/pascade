@@ -1,0 +1,6 @@
+program T;
+var
+  A: array of Integer := [1, 2];
+begin
+  print A;
+end.

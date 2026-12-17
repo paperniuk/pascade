@@ -1,0 +1,17 @@
+program StringCmp;
+
+var
+  S := 'Hello';
+
+begin
+  S := S + ' World';
+  print S;
+  print S = 'Hello World';
+  print S <> 'x';
+  print Copy(S, 7, 5);
+  print Pos('World', S);
+  print Length(S);
+  print Upper(S);
+  if Lower(S) = 'hello world' then
+    print 'matched lowercase';
+end.

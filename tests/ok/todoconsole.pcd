@@ -1,0 +1,47 @@
+program TodoConsole;
+
+type
+  TTodo = record
+    Title: String;
+    Done: Boolean;
+  end;
+
+var
+  Todos: array of TTodo;
+  Draft := 'milk';
+
+function LeftCount: Integer;
+begin
+  for Item in Todos do
+    if not Item.Done then
+      Result := Result + 1;
+end;
+
+procedure AddTodo;
+begin
+  if Trim(Draft) = '' then
+    Exit;
+  Append(Todos, TTodo(Title: Trim(Draft), Done: False));
+  Draft := '';
+end;
+
+procedure ShowAll;
+var
+  I: Integer;
+begin
+  for I := 0 to Length(Todos) - 1 do
+    print '{I}: {Todos[I].Title} done={Todos[I].Done}';
+end;
+
+begin
+  AddTodo;
+  Draft := 'bread';
+  AddTodo;
+  Draft := '   ';
+  AddTodo;
+  Todos[0].Done := True;
+  ShowAll;
+  print '{LeftCount} of {Length(Todos)} left';
+  Remove(Todos, 0);
+  print '{LeftCount} of {Length(Todos)} left after remove';
+end.

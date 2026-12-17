@@ -1,0 +1,4 @@
+tests/err/funcproc.pcd:8:3: error: a function cannot call the procedure 'Act'
+    8 |   Act;
+      |   ^^^
+hint: functions compute, procedures act

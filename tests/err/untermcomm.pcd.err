@@ -1,0 +1,3 @@
+tests/err/untermcomm.pcd:2:1: error: unterminated comment, expected '}'
+    2 | { unclosed comment
+      | ^

@@ -1,0 +1,46 @@
+program Records;
+
+type
+  TPoint = record
+    X: Integer;
+    Y: Integer;
+  end;
+  TBook = record
+    Title: String;
+    Price: Real;
+    InStock: Boolean;
+  end;
+
+var
+  P: TPoint;
+  Q: TPoint;
+  B: TBook;
+
+procedure Show(Pt: TPoint);
+begin
+  print '{Pt.X}, {Pt.Y}';
+end;
+
+begin
+  P := TPoint(X: 1, Y: 2);
+  Q := P;
+  Q.X := 99;
+  print P.X;
+  print Q.X;
+  Show(P);
+
+  B := TBook(Title: 'Dune', Price: 9.5, InStock: True);
+  print B.Title;
+  print B.Price;
+  print B.InStock;
+
+  var D := TBook(Title: 'Empty');
+  print '{D.Title}|{D.Price}|{D.InStock}';
+
+  P := TPoint();
+  print '{P.X},{P.Y}';
+
+  var List: array of TPoint := [TPoint(X: 1, Y: 1), TPoint(X: 2, Y: 4)];
+  for Item in List do
+    print '{Item.X}+{Item.Y}={Item.X + Item.Y}';
+end.

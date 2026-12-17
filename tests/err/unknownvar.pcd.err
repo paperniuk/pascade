@@ -1,0 +1,4 @@
+tests/err/unknownvar.pcd:5:3: error: unknown variable 'Cuont'
+    5 |   Cuont := Count + 1;
+      |   ^^^^^
+hint: did you mean 'Count'?

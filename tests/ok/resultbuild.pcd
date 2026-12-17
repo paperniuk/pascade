@@ -1,0 +1,12 @@
+program ResultBuild;
+
+function Build: array of Integer;
+begin
+  Append(Result, 1);
+  Append(Result, 2);
+end;
+
+begin
+  var A := Build;
+  print Length(A), A[0], A[1];
+end.

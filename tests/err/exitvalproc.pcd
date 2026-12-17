@@ -1,0 +1,8 @@
+program T;
+procedure P;
+begin
+  Exit(5);
+end;
+begin
+  P;
+end.

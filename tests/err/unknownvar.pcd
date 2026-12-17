@@ -1,0 +1,6 @@
+program T;
+var
+  Count: Integer := 0;
+begin
+  Cuont := Count + 1;
+end.

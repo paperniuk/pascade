@@ -1,0 +1,13 @@
+program Hello;
+
+var
+  Name := 'Pascade';
+  Times: Integer := 2;
+
+begin
+  print 'Hello, {Name}!';
+  print 'Braces: {{literal}} and {Times + 1} braces.';
+  print 'Quote: ''inside'' the string';
+  print '';
+  print 'after the empty line';
+end.

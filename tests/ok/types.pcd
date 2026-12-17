@@ -1,0 +1,26 @@
+program Types;
+
+const
+  Limit = 10;
+  Msg = 'const string';
+
+var
+  A := 42;
+  B := 3.5;
+  C := 'text';
+  D := true;
+  E: Integer;
+  F: String;
+  G: Boolean;
+  H: array of Integer;
+
+begin
+  print A, B, C, D;
+  print E, '{F}', G, Length(H);
+  print Limit;
+  print Msg;
+  E := Round(B);
+  print E;
+  A := 1 + 2;
+  print A;
+end.

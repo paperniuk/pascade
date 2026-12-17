@@ -1,0 +1,17 @@
+program Chained;
+
+var
+  X := 50;
+
+begin
+  print 0 < X <= 100;
+  print X <= 50;
+  print 0 < X < 10;
+  print 100 >= X >= 0;
+  print 1 < 2 <= 2;
+  X := 150;
+  print 0 < X <= 100;
+  print 'a' < 'b';
+  print 'abc' <= 'abd';
+  print 'b' < 'a';
+end.

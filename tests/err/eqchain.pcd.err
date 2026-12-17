@@ -1,0 +1,4 @@
+tests/err/eqchain.pcd:3:11: error: = and <> cannot be chained; compare one pair at a time
+    3 |   print 1 = 2 = 3;
+      |           ^
+hint: use and to combine two comparisons

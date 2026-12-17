@@ -1,0 +1,13 @@
+program BoolOps;
+
+begin
+  print true and false;
+  print true or false;
+  print not true;
+  print 1 < 2 and 2 < 3;
+  print 1 > 2 or 3 > 2;
+  var N := 5;
+  print N > 0 and N < 10;
+  print false and (1 div 0 = 1);
+  print true or (1 div 0 = 1);
+end.

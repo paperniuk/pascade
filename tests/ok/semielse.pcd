@@ -1,0 +1,27 @@
+program SemiElse;
+
+var
+  N := 3;
+
+begin
+  if N = 1 then
+    print 'one';
+  else if N = 2 then
+    print 'two';
+  else if N = 3 then
+    print 'three';
+  else
+    print 'many';
+
+  if N > 10 then
+    print 'big';
+  else
+    print 'small';
+
+  { the dangling else belongs to the nearest if }
+  if N > 1 then
+    if N = 3 then
+      print 'inner three';
+    else
+      print 'inner other';
+end.

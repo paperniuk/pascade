@@ -1,0 +1,27 @@
+program Procs;
+
+var
+  Total := 0;
+
+procedure AddOne;
+begin
+  Total := Total + 1;
+end;
+
+procedure AddN(N: Integer);
+begin
+  Total := Total + N;
+end;
+
+procedure Twice;
+begin
+  AddOne;
+  AddN(2);
+end;
+
+begin
+  AddOne;
+  AddN(10);
+  Twice;
+  print 'Total = {Total}';
+end.

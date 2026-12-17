@@ -1,0 +1,6 @@
+global 1
+inner sees 10
+global still 1
+block 2
+nested 100
+block Y again 2

@@ -1,0 +1,4 @@
+tests/err/stateconsole.pcd:3:3: error: state is not allowed in a console program
+    3 |   Count: Integer := 0;
+      |   ^^^^^
+hint: a console program ends with begin...end and uses var

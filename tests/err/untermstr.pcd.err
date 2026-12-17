@@ -1,0 +1,3 @@
+tests/err/untermstr.pcd:3:8: error: unterminated string, expected a closing quote
+    3 |   S := 'unterminated
+      |        ^

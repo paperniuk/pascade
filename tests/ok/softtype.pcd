@@ -1,0 +1,15 @@
+program SoftType;
+
+type
+  Point = record
+    X: Integer;
+    Y: Integer;
+  end;
+
+var
+  P: Point;
+
+begin
+  P := Point(X: 2, Y: 3);
+  print '{P.X},{P.Y}';
+end.

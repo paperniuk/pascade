@@ -1,0 +1,9 @@
+program A;
+
+procedure P;
+begin
+  print 1;
+
+begin
+  print 2;
+end.

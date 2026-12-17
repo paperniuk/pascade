@@ -1,0 +1,4 @@
+tests/err/recfield.pcd:10:4: error: record 'TPoint' has no field 'Z'
+   10 |   P.Z := 1;
+      |    ^^
+hint: valid fields: X, Y; did you mean 'X'

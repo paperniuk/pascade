@@ -1,0 +1,4 @@
+tests/err/deepnest.pcd:1003:1: error: the program is nested too deeply: more than 1000 levels of statement
+ 1003 | begin
+      | ^^^^^
+hint: split the work into routines or components

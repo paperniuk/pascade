@@ -1,0 +1,34 @@
+program Funcs;
+
+function Fact(N: Integer): Integer;
+begin
+  if N <= 1 then
+    Result := 1
+  else
+    Result := N * Fact(N - 1);
+end;
+
+function Fib(N: Integer): Integer;
+begin
+  if N < 2 then
+    Exit(N);
+  Result := Fib(N - 1) + Fib(N - 2);
+end;
+
+function Greet: String;
+begin
+  Result := 'hi';
+end;
+
+procedure Count;
+begin
+  print 'counted';
+end;
+
+begin
+  print 'Fact(5) = {Fact(5)}';
+  print 'Fib(10) = {Fib(10)}';
+  print Greet;
+  Count;
+  print Fib(1);
+end.

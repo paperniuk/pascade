@@ -1,0 +1,3 @@
+tests/err/missingsemi.pcd:4:3: error: expected ';' after the declaration but found identifier 'Y'
+    4 |   Y := 2;
+      |   ^

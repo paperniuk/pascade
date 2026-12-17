@@ -1,0 +1,7 @@
+program A;
+var
+  X: Integer := 1;
+begin
+  if X = 1 then begin
+    print 2;
+end.

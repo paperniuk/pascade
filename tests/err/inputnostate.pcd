@@ -1,0 +1,6 @@
+program T;
+const
+  C = 'fixed';
+view
+  Input C;
+end.

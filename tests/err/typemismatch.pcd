@@ -1,0 +1,5 @@
+program T;
+var
+  A: Integer := 'str';
+begin
+end.

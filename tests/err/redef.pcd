@@ -1,0 +1,5 @@
+program T;
+var
+  Length: Integer := 0;
+begin
+end.

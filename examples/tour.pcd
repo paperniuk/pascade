@@ -1,0 +1,37 @@
+program Tour;
+
+const
+  Limit = 15;
+
+var
+  Total: Integer := 0;
+  Name := 'Pascade';
+
+function Square(X: Integer): Integer;
+begin
+  Result := X * X;
+end;
+
+begin
+  // Variables and printing
+  print 'Hello from {Name}!';
+  print '2 + 3 * 4 =', 2 + 3 * 4;
+
+  { Conditions and a for loop }
+  for I := 1 to Limit do
+    if I mod 15 = 0 then print 'FizzBuzz';
+    else if I mod 3 = 0 then print 'Fizz';
+    else if I mod 5 = 0 then print 'Buzz';
+    else print I;
+
+  (* A while loop *)
+  while Total < 50 do
+    Total := Total + Square(4);
+  print 'Total is {Total}';
+
+  for I := 0 to 100 step 25 do
+    print '{I}%';
+
+  var Size := if 10 < Total <= 100 then 'medium' else 'other';
+  print 'Size: {Size}';
+end.

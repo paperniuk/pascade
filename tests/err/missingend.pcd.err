@@ -1,0 +1,3 @@
+tests/err/missingend.pcd:4:1: error: expected 'end' to close block (started at line 2) but found end of file
+    4 | 
+      | ^

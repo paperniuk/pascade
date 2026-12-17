@@ -1,0 +1,4 @@
+tests/err/inputnostate.pcd:5:9: error: Input binds only to a state variable
+    5 |   Input C;
+      |         ^
+hint: declare the variable in the state section

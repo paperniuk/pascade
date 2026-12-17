@@ -1,0 +1,15 @@
+program IfExpr;
+
+var
+  N := 7;
+
+begin
+  print if N > 10 then 'big' else 'small';
+  print if N mod 2 = 0 then 'even' else 'odd';
+  var Grade := if N >= 90 then 'A' else if N >= 5 then 'B' else 'C';
+  print 'Grade: {Grade}';
+  var M := if N > 5 then 1 else 2.5;
+  print M;
+  print not (N > 10);
+  print if N = 7 then 1 else 2.0;
+end.

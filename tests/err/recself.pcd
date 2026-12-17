@@ -1,0 +1,8 @@
+program T;
+type
+  TTree = record
+    Value: Integer;
+    Next: TTree;
+  end;
+begin
+end.

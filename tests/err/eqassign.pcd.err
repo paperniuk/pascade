@@ -1,0 +1,4 @@
+tests/err/eqassign.pcd:5:5: error: use ':=' for assignment, found '='
+    5 |   X = 2;
+      |     ^
+hint: in Pascade an assignment is written with ':='

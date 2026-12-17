@@ -1,0 +1,4 @@
+tests/err/recself.pcd:5:11: error: record 'TTree' cannot contain itself
+    5 |     Next: TTree;
+      |           ^^^^^
+hint: a record field must use a type that is already complete

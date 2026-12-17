@@ -1,0 +1,4 @@
+tests/err/strplus.pcd:3:13: error: operator + cannot join a string and an Integer
+    3 |   print 'a' + 5;
+      |             ^
+hint: use interpolation instead: write 'A{x}'

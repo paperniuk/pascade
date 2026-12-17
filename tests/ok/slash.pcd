@@ -1,0 +1,7 @@
+program Slash;
+
+begin
+  print '</b> </script>';
+  print 'back: a\b';
+  print 'ctl:  end';
+end.

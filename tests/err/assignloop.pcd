@@ -1,0 +1,5 @@
+program T;
+begin
+  for I := 1 to 3 do
+    I := I + 1;
+end.

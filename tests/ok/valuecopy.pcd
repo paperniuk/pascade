@@ -1,0 +1,66 @@
+program ValueCopy;
+
+type
+  TBox = record
+    Tags: array of Integer;
+  end;
+
+var
+  G: array of Integer := [1];
+  H: array of Integer := G;
+  Boxes: array of TBox;
+
+function Get: array of Integer;
+begin
+  Exit(G);
+end;
+
+procedure TakeArray(A: array of Integer);
+begin
+  Append(G, 2);
+  print 'param', Length(A);
+end;
+
+begin
+  Append(H, 5);
+  print 'global init', Length(G);
+
+  G := [1];
+  var M := G;
+  Append(M, 5);
+  print 'inline var', Length(G);
+
+  G := [1];
+  TakeArray(G);
+
+  G := [1];
+  var B := TBox(Tags: G);
+  Append(B.Tags, 5);
+  print 'record field', Length(G);
+
+  G := [1];
+  var N := [G];
+  Append(N[0], 5);
+  print 'array literal', Length(G);
+
+  G := [1];
+  var L: array of array of Integer;
+  Append(L, G);
+  Append(L[0], 5);
+  print 'append', Length(G);
+
+  G := [1];
+  var E := Get;
+  Append(E, 5);
+  print 'function result', Length(G);
+
+  G := [1];
+  var C := if True then G else H;
+  Append(C, 5);
+  print 'if expression', Length(G);
+
+  Append(Boxes, B);
+  var Q := Boxes[0];
+  Append(Q.Tags, 7);
+  print 'nested', Length(Boxes[0].Tags), Length(B.Tags);
+end.

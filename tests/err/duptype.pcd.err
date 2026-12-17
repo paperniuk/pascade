@@ -1,0 +1,3 @@
+tests/err/duptype.pcd:7:3: error: the name 'TA' is already declared
+    7 |   TA = record
+      |   ^^

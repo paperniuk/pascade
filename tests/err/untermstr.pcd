@@ -1,0 +1,5 @@
+program T;
+var
+  S := 'unterminated
+begin
+end.

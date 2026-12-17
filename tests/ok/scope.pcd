@@ -1,0 +1,24 @@
+program Scope;
+
+var
+  X := 1;
+
+procedure Inner;
+var
+  X := 10;
+begin
+  print 'inner sees {X}';
+end;
+
+begin
+  print 'global {X}';
+  Inner;
+  print 'global still {X}';
+  var Y := X + 1;
+  print 'block {Y}';
+  begin
+    var Y := 100;
+    print 'nested {Y}';
+  end;
+  print 'block Y again {Y}';
+end.

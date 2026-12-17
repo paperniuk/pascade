@@ -1,0 +1,26 @@
+program Counter;
+
+state
+  Count: Integer := 0;
+
+procedure Add;
+begin
+  Count := Count + 1;
+end;
+
+view
+  Column
+    Padding := 24;
+
+    Text 'Clicked {Count} times'
+      Size := 32;
+    end;
+
+    if Count >= 10 then
+      Text 'Wow, so many!';
+
+    Button 'Add'
+      OnClick := Add;
+    end;
+  end;
+end.

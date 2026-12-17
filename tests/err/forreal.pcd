@@ -1,0 +1,5 @@
+program T;
+begin
+  for I := 1.5 to 3.5 do
+    print I;
+end.

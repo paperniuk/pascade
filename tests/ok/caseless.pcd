@@ -1,0 +1,13 @@
+PROGRAM Caseless;
+
+VAR
+  MYVAR: INTEGER := 5;
+
+BEGIN
+  IF MYVAR > 3 THEN
+    PRINT 'big {MyVar}';
+  ELSE
+    PRINT 'small';
+  FOR i := 1 TO 2 DO
+    PRINT i;
+END.

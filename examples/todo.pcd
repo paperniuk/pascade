@@ -1,0 +1,94 @@
+program Todo;
+
+type
+  TTodo = record
+    Title: String;
+    Done: Boolean;
+  end;
+
+state
+  Todos: array of TTodo := [];
+  Draft: String := '';
+
+function LeftCount: Integer;
+begin
+  for Item in Todos do
+    if not Item.Done then
+      Result := Result + 1;
+end;
+
+procedure AddTodo;
+begin
+  if Trim(Draft) = '' then Exit;
+  Append(Todos, TTodo(Title: Trim(Draft), Done: False));
+  Draft := '';
+end;
+
+procedure ToggleTodo(Index: Integer);
+begin
+  Todos[Index].Done := not Todos[Index].Done;
+end;
+
+procedure RemoveTodo(Index: Integer);
+begin
+  Remove(Todos, Index);
+end;
+
+component TodoRow(Item: TTodo; Index: Integer);
+view
+  Row
+    Spacing := 12;
+    Align := Centered;
+
+    Checkbox Item.Title
+      Checked := Item.Done;
+      OnChange := ToggleTodo(Index);
+    end;
+
+    Spacer;
+
+    Button 'Delete'
+      Kind := Danger;
+      OnClick := RemoveTodo(Index);
+    end;
+  end;
+end;
+
+view
+  Card
+    Spacing := 16;
+
+    Text 'My tasks'
+      Size := 28;
+      Bold := True;
+    end;
+
+    Row
+      Spacing := 8;
+
+      Input Draft
+        Placeholder := 'What needs to be done?';
+        Expand := True;
+        OnEnter := AddTodo;
+      end;
+
+      Button 'Add'
+        Kind := Primary;
+        Enabled := Trim(Draft) <> '';
+        OnClick := AddTodo;
+      end;
+    end;
+
+    if Length(Todos) = 0 then
+      Text 'Nothing here yet'
+        Color := Gray;
+      end;
+    else begin
+      for Item, I in Todos do
+        TodoRow(Item, I);
+
+      Divider;
+      Text '{LeftCount} of {Length(Todos)} left';
+    end;
+  end;
+end.

@@ -1,0 +1,3 @@
+tests/err/assignparam.pcd:4:3: error: parameter 'N' is read-only
+    4 |   N := 5;
+      |   ^

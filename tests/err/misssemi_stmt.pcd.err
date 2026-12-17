@@ -1,0 +1,4 @@
+tests/err/misssemi_stmt.pcd:4:3: error: expected ';' after the statement but found 'print'
+    4 |   print 2;
+      |   ^^^^^
+hint: a statement is terminated by ';'

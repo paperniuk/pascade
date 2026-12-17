@@ -1,0 +1,4 @@
+tests/err/eventfunc.pcd:8:16: error: the event 'OnClick' needs a procedure, not a function
+    8 |     OnClick := Calc;
+      |                ^^^^
+hint: functions compute, procedures act

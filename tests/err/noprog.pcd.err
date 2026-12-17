@@ -1,0 +1,3 @@
+tests/err/noprog.pcd:1:1: error: expected 'program' but found 'var'
+    1 | var X := 1;
+      | ^^^

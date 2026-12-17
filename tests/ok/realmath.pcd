@@ -1,0 +1,15 @@
+program RealMath;
+
+begin
+  print 1 / 4;
+  print 1.5 + 1.5;
+  print 2 * 0.1;
+  print 10 / 3;
+  var R := 2.5;
+  print Round(R);
+  print Trunc(R);
+  print if R > 2 then 1.5 else 2;
+  print 7 / 2 + 1;
+  print Sqrt(2);
+  print 0 - 1.5;
+end.

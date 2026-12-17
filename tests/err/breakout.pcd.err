@@ -1,0 +1,3 @@
+tests/err/breakout.pcd:3:3: error: 'break' is only allowed inside a loop
+    3 |   break;
+      |   ^^^^^

@@ -1,0 +1,23 @@
+program Broken;
+
+state
+  Count: Integer := 0;
+
+procedure Add;
+begin
+  Cuont := Count + 1;   { typo on purpose: Cuont }
+end;
+
+view
+  Colum               { typo on purpose: Colum instead of Column }
+    Padding := 24;
+
+    Text 'Clicked {Count} times'
+      Size := 32;
+    end;
+
+    Button 'Add'
+      OnClick := Add;
+    end;
+  end;
+end.

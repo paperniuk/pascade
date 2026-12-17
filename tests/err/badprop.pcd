@@ -1,0 +1,6 @@
+program T;
+view
+  Text 'hello'
+    Colour := Red;
+  end;
+end.

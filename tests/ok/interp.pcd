@@ -1,0 +1,14 @@
+program Interp;
+
+var
+  Name := 'world';
+  Price: Real := 19.99;
+
+begin
+  print 'Hello {Name}';
+  print 'Total: {Price * 2}';
+  print 'Braces {{like}} this';
+  print 'Upper {Upper(Name)}!';
+  print 'Sum {1 + 2 * 3}';
+  print '{Name}{Name}';
+end.

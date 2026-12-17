@@ -1,0 +1,4 @@
+program T;
+begin
+  print 'a' + 5;
+end.

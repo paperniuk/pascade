@@ -1,0 +1,12 @@
+tests/note/typename.pcd:4:3: note: type name 'Point' does not start with T
+    4 |   Point = record
+      |   ^^^^^
+hint: type names usually start with T: TPoint
+tests/note/typename.pcd:7:3: note: type name 'Tree' does not start with T
+    7 |   Tree = record
+      |   ^^^^
+hint: type names usually start with T: TTree
+tests/note/typename.pcd:10:3: note: type name 'shape' does not start with T
+   10 |   shape = record
+      |   ^^^^^
+hint: type names usually start with T: TShape

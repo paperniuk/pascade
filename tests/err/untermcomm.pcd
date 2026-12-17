@@ -1,0 +1,4 @@
+program T;
+{ unclosed comment
+begin
+end.

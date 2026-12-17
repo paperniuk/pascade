@@ -1,0 +1,22 @@
+program Loops;
+
+var
+  I := 0;
+  Sum := 0;
+
+begin
+  while I < 5 do
+  begin
+    I := I + 1;
+    Sum := Sum + I;
+  end;
+  print 'Sum 1..5 = {Sum}';
+
+  I := 0;
+  repeat
+    I := I + 1;
+    if I mod 2 = 0 then
+      Continue;
+    print 'odd {I}';
+  until I >= 5;
+end.

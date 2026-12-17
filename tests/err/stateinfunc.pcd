@@ -1,0 +1,11 @@
+program T;
+state
+  Count: Integer := 0;
+function Bad: Integer;
+begin
+  Count := Count + 1;
+  Result := Count;
+end;
+view
+  Text 'x';
+end.

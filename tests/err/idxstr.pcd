@@ -1,0 +1,6 @@
+program T;
+var
+  S := 'abc';
+begin
+  print S[1];
+end.

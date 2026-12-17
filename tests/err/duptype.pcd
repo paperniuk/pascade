@@ -1,0 +1,13 @@
+program DupType;
+
+type
+  TA = record
+    X: Integer;
+  end;
+  TA = record
+    Y: Integer;
+  end;
+
+begin
+  print 'ok';
+end.

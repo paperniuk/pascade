@@ -1,0 +1,13 @@
+program T;
+procedure Act;
+begin
+  print 'acting';
+end;
+function Bad: Integer;
+begin
+  Act;
+  Result := 1;
+end;
+begin
+  print Bad;
+end.

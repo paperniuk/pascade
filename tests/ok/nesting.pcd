@@ -1,0 +1,25 @@
+program Nesting;
+
+function Square(N: Integer): Integer;
+begin
+  Result := N * N;
+end;
+
+function SumOfSquares(A, B: Integer): Integer;
+begin
+  Result := Square(A) + Square(B);
+end;
+
+procedure Report(When: String; Value: Integer);
+begin
+  print '{When}: {Value}';
+end;
+
+begin
+  Report('3,4', SumOfSquares(3, 4));
+  Report('5,5', SumOfSquares(5, 5));
+  if SumOfSquares(3, 4) < SumOfSquares(5, 5) then
+    Report('order', 1)
+  else
+    Report('order', 2);
+end.

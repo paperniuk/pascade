@@ -1,0 +1,4 @@
+tests/err/columntypo.pcd:12:3: error: unknown widget 'Colum'
+   12 |   Colum               { typo on purpose: Colum instead of Column }
+      |   ^^^^^
+hint: did you mean 'Column'?

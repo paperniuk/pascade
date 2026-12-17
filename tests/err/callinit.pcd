@@ -1,0 +1,9 @@
+program T;
+function Twice(N: Integer): Integer;
+begin
+  Result := N * 2;
+end;
+var
+  A := Twice(5);
+begin
+end.

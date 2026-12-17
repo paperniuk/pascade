@@ -1,0 +1,7 @@
+program A;
+view
+  Column
+    Row
+      Text 'x';
+  end;
+end.

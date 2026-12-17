@@ -1,0 +1,213 @@
+program Calculator;
+
+state
+  Display := '0';
+  Accu: Real := 0;
+  Op := '';
+  Fresh := True;
+  Err := False;
+
+{ ShowDivByZero reports the error on the display and waits for a new
+  number; the calculator never crashes on 1 / 0. }
+procedure ShowDivByZero;
+begin
+  Display := 'div by 0';
+  Err := True;
+  Accu := 0;
+  Op := '';
+  Fresh := True;
+end;
+
+{ Compute applies the pending operation to X. With no pending
+  operation, X starts the accumulation. }
+procedure Compute(X: Real);
+begin
+  if Op = '' then
+    Accu := X
+  else if Op = '+' then
+    Accu := Accu + X
+  else if Op = '-' then
+    Accu := Accu - X
+  else if Op = '*' then
+    Accu := Accu * X
+  else if Op = '/' then
+    if X = 0 then
+      ShowDivByZero
+    else
+      Accu := Accu / X;
+end;
+
+procedure DigitClick(D: String);
+begin
+  if Err then
+  begin
+    Err := False;
+    Accu := 0;
+    Op := '';
+  end;
+  if Fresh or (Display = '0') then
+  begin
+    Display := D;
+    Fresh := False;
+  end
+  else if Length(Display) < 12 then
+    Display := Display + D;
+end;
+
+{ A second dot is ignored: '1..2' must not happen. A dot starts a new
+  number when one is about to begin (Fresh), even if the old display
+  still shows one. }
+procedure DotClick;
+begin
+  if Fresh or (Pos('.', Display) = 0) then
+    DigitClick('.');
+end;
+
+procedure OpClick(NewOp: String);
+begin
+  if Err then
+    Exit;
+  Compute(StrToFloatDef(Display, 0));
+  if Err then
+    Exit;
+  Op := NewOp;
+  Fresh := True;
+end;
+
+procedure Equals;
+begin
+  if Err then
+    Exit;
+  Compute(StrToFloatDef(Display, 0));
+  if Err then
+    Exit;
+  Display := '{Accu}';
+  Op := '';
+  Fresh := True;
+end;
+
+procedure ClearAll;
+begin
+  Display := '0';
+  Accu := 0;
+  Op := '';
+  Fresh := True;
+  Err := False;
+end;
+
+view
+  Card
+    Spacing := 16;
+
+    Text '{Display}'
+      Size := 36;
+      Bold := True;
+    end;
+
+    Column
+      Spacing := 8;
+
+      Row
+        Spacing := 8;
+        Button '7'
+          Kind := Secondary;
+          Expand := True;
+          OnClick := DigitClick('7');
+        end;
+        Button '8'
+          Kind := Secondary;
+          Expand := True;
+          OnClick := DigitClick('8');
+        end;
+        Button '9'
+          Kind := Secondary;
+          Expand := True;
+          OnClick := DigitClick('9');
+        end;
+        Button '/'
+          Kind := Primary;
+          Expand := True;
+          OnClick := OpClick('/');
+        end;
+      end;
+
+      Row
+        Spacing := 8;
+        Button '4'
+          Kind := Secondary;
+          Expand := True;
+          OnClick := DigitClick('4');
+        end;
+        Button '5'
+          Kind := Secondary;
+          Expand := True;
+          OnClick := DigitClick('5');
+        end;
+        Button '6'
+          Kind := Secondary;
+          Expand := True;
+          OnClick := DigitClick('6');
+        end;
+        Button '*'
+          Kind := Primary;
+          Expand := True;
+          OnClick := OpClick('*');
+        end;
+      end;
+
+      Row
+        Spacing := 8;
+        Button '1'
+          Kind := Secondary;
+          Expand := True;
+          OnClick := DigitClick('1');
+        end;
+        Button '2'
+          Kind := Secondary;
+          Expand := True;
+          OnClick := DigitClick('2');
+        end;
+        Button '3'
+          Kind := Secondary;
+          Expand := True;
+          OnClick := DigitClick('3');
+        end;
+        Button '-'
+          Kind := Primary;
+          Expand := True;
+          OnClick := OpClick('-');
+        end;
+      end;
+
+      Row
+        Spacing := 8;
+        Button '0'
+          Kind := Secondary;
+          Expand := True;
+          OnClick := DigitClick('0');
+        end;
+        Button '.'
+          Kind := Secondary;
+          Expand := True;
+          OnClick := DotClick;
+        end;
+        Button 'C'
+          Kind := Danger;
+          Expand := True;
+          OnClick := ClearAll;
+        end;
+        Button '+'
+          Kind := Primary;
+          Expand := True;
+          OnClick := OpClick('+');
+        end;
+      end;
+
+      Button '='
+        Kind := Primary;
+        Expand := True;
+        OnClick := Equals;
+      end;
+    end;
+  end;
+end.

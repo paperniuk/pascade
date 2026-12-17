@@ -1,0 +1,3 @@
+tests/err/assignloop.pcd:4:5: error: loop variable 'I' cannot be assigned
+    4 |     I := I + 1;
+      |     ^

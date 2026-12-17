@@ -1,0 +1,20 @@
+program Fibonacci;
+
+const
+  Count = 10; { how many numbers to show }
+
+var
+  A := 0;
+  B := 1;
+
+begin
+  print 'The first {Count} Fibonacci numbers:';
+  print '';
+  for I := 1 to Count do
+  begin
+    print A;
+    var Next := A + B;
+    A := B;
+    B := Next;
+  end;
+end.

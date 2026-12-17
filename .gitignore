@@ -1,0 +1,9 @@
+# build output (make clean removes it)
+build/
+
+# macOS
+.DS_Store
+
+# local presentations and notes
+docs/
+*.pptx

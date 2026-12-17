@@ -1,0 +1,3 @@
+tests/err/missend_if.pcd:7:4: error: expected 'end' to close block (started at line 4) but found '.'
+    7 | end.
+      |    ^

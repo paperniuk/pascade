@@ -1,0 +1,6 @@
+tests/err/forreal.pcd:3:12: error: the bounds of a for loop must be Integer, got Real
+    3 |   for I := 1.5 to 3.5 do
+      |            ^^^
+tests/err/forreal.pcd:3:19: error: the bounds of a for loop must be Integer, got Real
+    3 |   for I := 1.5 to 3.5 do
+      |                   ^^^

@@ -1,0 +1,6 @@
+program T;
+var
+  Count: Integer := 0;
+view
+  Text 'x';
+end.

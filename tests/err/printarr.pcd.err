@@ -1,0 +1,4 @@
+tests/err/printarr.pcd:5:9: error: cannot print an array or a record
+    5 |   print A;
+      |         ^
+hint: print a value, for example a field of a record

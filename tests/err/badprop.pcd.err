@@ -1,0 +1,4 @@
+tests/err/badprop.pcd:4:5: error: widget 'Text' has no property 'Colour'
+    4 |     Colour := Red;
+      |     ^^^^^^
+hint: valid properties: Padding, Width, Height, Radius, Color, Background, Expand, Size, Bold, Italic, Strike; did you mean 'Color'

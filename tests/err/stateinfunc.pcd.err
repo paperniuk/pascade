@@ -1,0 +1,4 @@
+tests/err/stateinfunc.pcd:6:3: error: a function cannot change state
+    6 |   Count := Count + 1;
+      |   ^^^^^
+hint: move the change into a procedure

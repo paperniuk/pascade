@@ -1,0 +1,23 @@
+program ForLoops;
+
+begin
+  for I := 1 to 5 do
+    print I;
+  for I := 5 downto 1 step 2 do
+    print I;
+  for I := 0 to 10 step 5 do
+    print '{I}!';
+  var Words: array of String := ['a', 'bb', 'ccc'];
+  for W in Words do
+    print W;
+  for W, K in Words do
+    print '{K}:{W}';
+  { the loop runs over a copy: appending inside must not show up }
+  for W, K in Words do
+  begin
+    if K = 0 then
+      Append(Words, 'dd');
+    print W;
+  end;
+  print 'len now {Length(Words)}';
+end.

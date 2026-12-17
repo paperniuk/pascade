@@ -1,0 +1,7 @@
+tests/err/notewitherror.pcd:4:3: note: type name 'Point' does not start with T
+    4 |   Point = record
+      |   ^^^^^
+hint: type names usually start with T: TPoint
+tests/err/notewitherror.pcd:9:9: error: unknown variable 'Missing'
+    9 |   print Missing;
+      |         ^^^^^^^

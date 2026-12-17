@@ -1,0 +1,61 @@
+tests/err/toomany.pcd:3:3: error: unknown variable 'A'
+    3 |   A := 1;
+      |   ^
+tests/err/toomany.pcd:4:3: error: unknown variable 'B'
+    4 |   B := 2;
+      |   ^
+tests/err/toomany.pcd:5:3: error: unknown variable 'C'
+    5 |   C := 3;
+      |   ^
+tests/err/toomany.pcd:6:3: error: unknown variable 'D'
+    6 |   D := 4;
+      |   ^
+tests/err/toomany.pcd:7:3: error: unknown variable 'E'
+    7 |   E := 5;
+      |   ^
+tests/err/toomany.pcd:8:3: error: unknown variable 'F'
+    8 |   F := 6;
+      |   ^
+tests/err/toomany.pcd:9:3: error: unknown variable 'G'
+    9 |   G := 7;
+      |   ^
+tests/err/toomany.pcd:10:3: error: unknown variable 'H'
+   10 |   H := 8;
+      |   ^
+tests/err/toomany.pcd:11:3: error: unknown variable 'I'
+   11 |   I := 9;
+      |   ^
+tests/err/toomany.pcd:12:3: error: unknown variable 'J'
+   12 |   J := 10;
+      |   ^
+tests/err/toomany.pcd:13:3: error: unknown variable 'K'
+   13 |   K := 11;
+      |   ^
+tests/err/toomany.pcd:14:3: error: unknown variable 'L'
+   14 |   L := 12;
+      |   ^
+tests/err/toomany.pcd:15:3: error: unknown variable 'M'
+   15 |   M := 13;
+      |   ^
+tests/err/toomany.pcd:16:3: error: unknown variable 'N'
+   16 |   N := 14;
+      |   ^
+tests/err/toomany.pcd:17:3: error: unknown variable 'O'
+   17 |   O := 15;
+      |   ^
+tests/err/toomany.pcd:18:3: error: unknown variable 'P'
+   18 |   P := 16;
+      |   ^
+tests/err/toomany.pcd:19:3: error: unknown variable 'Q'
+   19 |   Q := 17;
+      |   ^
+tests/err/toomany.pcd:20:3: error: unknown variable 'R'
+   20 |   R := 18;
+      |   ^
+tests/err/toomany.pcd:21:3: error: unknown variable 'S'
+   21 |   S := 19;
+      |   ^
+tests/err/toomany.pcd:22:3: error: unknown variable 'T'
+   22 |   T := 20;
+      |   ^
+error: too many errors, stopping

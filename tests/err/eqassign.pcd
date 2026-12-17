@@ -1,0 +1,6 @@
+program T;
+var
+  X := 1;
+begin
+  X = 2;
+end.

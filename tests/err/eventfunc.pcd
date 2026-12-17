@@ -1,0 +1,10 @@
+program T;
+function Calc: Integer;
+begin
+  Result := 1;
+end;
+view
+  Button 'Go'
+    OnClick := Calc;
+  end;
+end.

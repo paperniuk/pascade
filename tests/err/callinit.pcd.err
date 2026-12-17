@@ -1,0 +1,4 @@
+tests/err/callinit.pcd:7:8: error: initial values cannot call routines
+    7 |   A := Twice(5);
+      |        ^^^^^
+hint: only built-in functions are allowed in initial values

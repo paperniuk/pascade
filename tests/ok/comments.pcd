@@ -1,0 +1,14 @@
+program Comments; // a line comment
+
+{ a block comment }
+
+(* another
+   multiline comment *)
+
+var
+  X := 5; // trailing comment
+
+begin
+  { print 999; }
+  print X;
+end.

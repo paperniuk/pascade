@@ -1,0 +1,9 @@
+global init 1
+inline var 1
+param 1
+record field 1
+array literal 1
+append 1
+function result 1
+if expression 1
+nested 2 2

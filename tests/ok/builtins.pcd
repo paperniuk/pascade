@@ -1,0 +1,27 @@
+program Builtins;
+
+begin
+  print Length('hello');
+  print Upper('hello');
+  print Lower('HeLLo');
+  print Trim('  padded  ');
+  print Copy('hello', 2, 3);
+  print Pos('ll', 'hello');
+  print StrToIntDef('42', 0);
+  print StrToIntDef('abc', -1);
+  print StrToIntDef(' 7 ', 0);
+  print StrToFloatDef('3.5', 0);
+  print StrToFloatDef('zz', 9);
+  print Round(2.5);
+  print Round(-2.5);
+  print Round(2.4);
+  print Trunc(2.9);
+  print Trunc(-2.9);
+  print Abs(-5);
+  print Abs(-2.5);
+  print Min(3, 7);
+  print Max(3, 7);
+  print Sqrt(16);
+  var A: array of Integer := [1, 2, 3];
+  print Length(A);
+end.

@@ -1,0 +1,4 @@
+tests/err/dupdecl.pcd:4:3: error: 'X' is already declared in this block
+    4 |   X := 2;
+      |   ^
+hint: a nested block may declare its own X

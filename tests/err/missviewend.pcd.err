@@ -1,0 +1,3 @@
+tests/err/missviewend.pcd:7:4: error: expected 'end' to close view (started at line 2) but found '.'
+    7 | end.
+      |    ^

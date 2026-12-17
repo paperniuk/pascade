@@ -1,0 +1,31 @@
+program Arrays;
+
+var
+  A: array of Integer := [1, 2, 3];
+  B: array of Integer;
+
+begin
+  print Length(A);
+  print A[0];
+  A[2] := 30;
+  print A[2];
+
+  B := A;
+  B[0] := 99;
+  print A[0];
+  print B[0];
+
+  Append(A, 4);
+  print Length(A);
+  Remove(A, 1);
+  print Length(A);
+  print A[0], A[1], A[2];
+  Clear(A);
+  print Length(A);
+
+  var S := ['a', 'b'];
+  for V in S do
+    print V;
+  print if Length(S) > 0 then 'non-empty' else 'empty';
+  print Length(B);
+end.

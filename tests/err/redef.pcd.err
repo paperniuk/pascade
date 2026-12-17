@@ -1,0 +1,4 @@
+tests/err/redef.pcd:3:3: error: cannot redefine the built-in 'Length'
+    3 |   Length: Integer := 0;
+      |   ^^^^^^
+hint: built-in functions, constants, types and widgets keep their names

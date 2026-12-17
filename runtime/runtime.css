@@ -1,0 +1,228 @@
+/* Pascade runtime styles.
+   The base looks modern without a single property set: system font,
+   centred content, neat spacing, rounded corners, hover/focus/disabled
+   states. Light theme only. Everything must fit a 375px phone. */
+
+:root {
+  --pd-bg: #f6f7f9;
+  --pd-card: #ffffff;
+  --pd-text: #212529;
+  --pd-muted: #868e96;
+  --pd-border: #e9ecef;
+  --pd-primary: #1971c2;
+  --pd-primary-text: #ffffff;
+  --pd-danger: #e03131;
+  --pd-radius: 10px;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--pd-bg);
+  color: var(--pd-text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+/* the app column: centred, at most about 720px wide */
+#pd-app {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 16px 64px;
+}
+
+/* ---------- widgets ---------- */
+
+.pd-column { display: flex; flex-direction: column; }
+.pd-row    { display: flex; flex-direction: row; }
+
+.pd-card {
+  background: var(--pd-card);
+  border: 1px solid var(--pd-border);
+  border-radius: var(--pd-radius);
+  padding: 16px;
+  box-shadow: 0 1px 2px rgba(33, 37, 41, 0.05);
+}
+
+.pd-text {
+  overflow-wrap: anywhere;   /* long text wraps instead of overflowing */
+  min-width: 0;
+}
+
+.pd-spacer { flex: 1 1 auto; }
+
+.pd-divider {
+  border: none;
+  border-top: 1px solid var(--pd-border);
+  margin: 4px 0;
+  width: 100%;
+}
+
+button.pd-button {
+  font: inherit;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 8px 14px;
+  cursor: pointer;
+  background: #e9ecef;
+  color: var(--pd-text);
+  transition: background 0.12s ease;
+  max-width: 100%;
+}
+button.pd-button:hover { background: #dee2e6; }
+button.pd-button:active { transform: translateY(1px); }
+button.pd-button:focus-visible {
+  outline: 2px solid var(--pd-primary);
+  outline-offset: 2px;
+}
+button.pd-button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+button.pd-button:disabled:active { transform: none; }
+
+button.pd-primary {
+  background: var(--pd-primary);
+  color: var(--pd-primary-text);
+}
+button.pd-primary:hover { background: #1864ab; }
+
+button.pd-danger {
+  background: var(--pd-danger);
+  color: #fff;
+}
+button.pd-danger:hover { background: #c92a2a; }
+
+input.pd-input {
+  font: inherit;
+  color: var(--pd-text);
+  background: #fff;
+  border: 1px solid #ced4da;
+  border-radius: 8px;
+  padding: 8px 12px;
+  min-width: 0;
+  max-width: 100%;
+}
+input.pd-input::placeholder { color: var(--pd-muted); }
+input.pd-input:focus {
+  outline: 2px solid var(--pd-primary);
+  outline-offset: 1px;
+  border-color: var(--pd-primary);
+}
+
+label.pd-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  min-width: 0;
+}
+label.pd-check input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--pd-primary);
+  flex: 0 0 auto;
+}
+label.pd-check .pd-text { overflow-wrap: anywhere; }
+
+img.pd-image {
+  max-width: 100%;
+  border-radius: var(--pd-radius);
+  display: block;
+}
+
+/* ---------- console terminal ---------- */
+
+#pd-term {
+  max-width: 720px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+#pd-term pre {
+  background: #1e2126;
+  color: #e9ecef;
+  border-radius: var(--pd-radius);
+  padding: 16px;
+  margin: 0;
+  overflow-x: auto;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 14px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* ---------- serve: log panel ---------- */
+
+#pd-log {
+  position: fixed;
+  left: 0; right: 0; bottom: 0;
+  background: #1e2126;
+  color: #e9ecef;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13px;
+  max-height: 40vh;
+  overflow: auto;
+  z-index: 40;
+}
+#pd-log summary {
+  cursor: pointer;
+  padding: 6px 16px;
+  color: #adb5bd;
+  position: sticky;
+  top: 0;
+  background: #1e2126;
+}
+#pd-log pre { margin: 0; padding: 0 16px 12px; white-space: pre-wrap; }
+
+/* ---------- error overlay ---------- */
+
+#pd-error {
+  position: fixed;
+  inset: 0;
+  background: rgba(33, 37, 41, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 50;
+}
+#pd-error[hidden] { display: none; }
+#pd-errorbox {
+  background: #fff;
+  border-radius: var(--pd-radius);
+  max-width: 900px;
+  width: 100%;
+  padding: 20px 24px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+  border-left: 6px solid var(--pd-danger);
+}
+#pd-errorbox h2 {
+  margin: 0 0 8px;
+  font-size: 18px;
+  color: var(--pd-danger);
+}
+#pd-errorbox pre {
+  margin: 0;
+  /* diagnostics keep their line breaks and their alignment; a line
+     that is too long scrolls instead of wrapping. On a narrow window
+     the monospace shrinks so a whole diagnostic line still fits. */
+  white-space: pre;
+  overflow-x: auto;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: clamp(7px, 2vw, 14px);
+}
+/* on a phone the box goes edge to edge: a diagnostic line needs the
+   whole width more than it needs a rounded corner */
+@media (max-width: 480px) {
+  #pd-error { padding: 0; }
+  #pd-errorbox {
+    border-radius: 0;
+    padding: 14px 10px;
+    max-width: none;
+  }
+}

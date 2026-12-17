@@ -1,0 +1,4 @@
+tests/err/idxstr.pcd:5:10: error: strings cannot be indexed
+    5 |   print S[1];
+      |          ^
+hint: use Copy(S, Start, Count)

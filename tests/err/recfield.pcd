@@ -1,0 +1,11 @@
+program T;
+type
+  TPoint = record
+    X: Integer;
+    Y: Integer;
+  end;
+var
+  P: TPoint;
+begin
+  P.Z := 1;
+end.

@@ -1,0 +1,3 @@
+tests/err/empty.pcd:1:1: error: expected 'program' but found end of file
+    1 | 
+      | ^

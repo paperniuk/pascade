@@ -1,0 +1,3 @@
+tests/err/exitvalproc.pcd:4:3: error: Exit with a value is only allowed inside a function
+    4 |   Exit(5);
+      |   ^^^^

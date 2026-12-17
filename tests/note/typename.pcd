@@ -1,0 +1,19 @@
+program TypeNames;
+
+type
+  Point = record
+    X: Integer;
+  end;
+  Tree = record
+    Height: Integer;
+  end;
+  shape = record
+    Size: Integer;
+  end;
+  TOk = record
+    Value: Integer;
+  end;
+
+begin
+  print 'ok';
+end.

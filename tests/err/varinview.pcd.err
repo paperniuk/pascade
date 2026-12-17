@@ -1,0 +1,4 @@
+tests/err/varinview.pcd:3:3: error: var is not allowed in a program with a view
+    3 |   Count: Integer := 0;
+      |   ^^^^^
+hint: use "state" in programs with a view
